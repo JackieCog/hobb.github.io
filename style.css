@@ -1,1 +1,108 @@
-
+.title{
+    color:black;
+    position: relative;
+    font-style: bold;
+    text-align: center;
+}
+html:not(.rsns){
+    background-image: url("https://insideosaka.com/wp-content/uploads/2016/09/Osaka_Itineraries-L.jpg");
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 70%;
+    background-size: cover;
+    background-position: center center;
+    font-family:times;
+}
+#blurred{
+    filter: blur(100px);
+}
+#button{
+    position:relative;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    text-align: center;
+}
+#button:hover{
+    color:blue;
+    transition:2.5s;
+}
+.small{
+    height: 25%;
+    width: 25%;
+}
+th{
+    border-width: 2px;
+    margin: 25px;
+    border-color: steelblue;
+    border-style: double;
+}
+.coolio{
+    font-family: 'Courier New';
+    font-style: bold;
+}
+td{
+    border-width: 2px;
+    margin: 5px;
+    border-color: steelblue;
+    border-style: double;
+}
+.list-link{
+    position:relative;
+    color:orange;
+    text-align: center;
+    font-style: italic;
+}
+.footer-link{
+    color: powderblue;
+    border-color: palevioletred;
+    border-width: 3px;
+    border-style: solid;
+    align-self: center;
+    margin-bottom: 5px;
+}
+#world-go-spinny{
+    background-color:tomato;
+    margin: 0 auto;
+    padding: 5px;
+    align-self: center;
+    position:relative;
+    cursor: not-allowed;
+}
+#reveal{
+    display: none;
+    position:absolute;
+    background-color: #f9f9f9;
+}
+#world-go-spinny:active .reveal{
+    display:block;
+    position:static;
+    background-color: thistle;
+}
+.title{
+    font-family:times;
+    color:springgreen;
+    outline-color:silver;
+    text-align:center;
+}
+#qti{
+    padding-top: 5px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 5px;
+    background-color: Thistle;
+    border-style: solid;
+    border-width: 3px;
+    border-color: springgreen;
+    position: relative;
+    margin: 0 auto;
+}
+#plagurized{
+    border-color: plum;
+    border-width: 3px;
+    border-style: solid;
+    position:relative;
+    margin-top: 25px;
+    padding: 3px;
+    margin: auto;
+    align-self: center;
+}
